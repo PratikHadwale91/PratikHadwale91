@@ -1,343 +1,170 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:080C24,45:123B62,100:00D9C5&text=PRATIK%20HADWALE&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=BIG%20DATA%20%7C%20ARTIFICIAL%20INTELLIGENCE%20%7C%20MACHINE%20LEARNING&descSize=13&descAlignY=62&animation=fadeIn" />
+# PRATIK HADWALE
 
-<br/>
+### Big Data Analytics | AI & ML | Aspiring Data Engineer
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=00D9C5&center=true&vCenter=true&width=700&lines=Big+Data+Analytics+Enthusiast;Artificial+Intelligence+%26+Machine+Learning;Exploring+Data+Science+%26+Cloud;Building+Intelligent+Data+Solutions" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00BFC4&center=true&vCenter=true&width=650&lines=Big+Data+Analytics+Enthusiast;AI+%26+Machine+Learning;Aspiring+Data+Engineer;Building+Real-World+Data+Solutions" alt="Typing SVG" />
 
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/pratik-hadwale-8ab870373/">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/PratikHadwale91">
-<img src="https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/FOCUS-ARTIFICIAL%20INTELLIGENCE-6C63FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/FOCUS-BIG%20DATA-00BFA6?style=flat-square"/>
-<img src="https://img.shields.io/badge/FOCUS-DATA%20SCIENCE-168AAD?style=flat-square"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/pratik-hadwale-8ab870373/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/PratikHadwale91)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00BFC4?style=for-the-badge&logo=vercel)](https://pratik414.vercel.app/)
 
 </div>
 
 ---
 
-## 👨‍💻 ABOUT ME
+## 👨‍💻 About Me
 
-Hello! I'm **Pratik Hadwale**, a Computer Engineering graduate with an Honours specialization in Artificial Intelligence & Machine Learning, currently pursuing a **Post Graduate Diploma in Big Data Analytics at C-DAC Mumbai**.
+I'm a Computer Engineering graduate with Honours in Artificial Intelligence and Machine Learning, currently pursuing **PGCP in Big Data Analytics at C-DAC Kharghar**.
 
-My interests lie at the intersection of Artificial Intelligence, Machine Learning, Big Data and Data Science.
+I'm passionate about Data Engineering, Big Data Analytics, and Machine Learning. I enjoy building practical projects that transform raw data into meaningful insights and develop my understanding of real-world data systems.
 
-I enjoy exploring how data can be transformed into meaningful insights and how intelligent technologies can help solve real-world problems.
-
-- 🎓 Computer Engineering Graduate — University of Mumbai
-- 🤖 Honours in Artificial Intelligence & Machine Learning
-- 📊 PG Diploma in Big Data Analytics — C-DAC Mumbai
-- 🧠 Interested in Artificial Intelligence and Machine Learning
-- 📈 Exploring Data Science and Predictive Analytics
-- ⚡ Learning Big Data Processing and Real-Time Analytics
-- ☁️ Exploring Cloud Computing and Data Engineering
+- 🎓 Computer Engineering graduate with Honours in AI & ML.
+- 📊 Currently pursuing PGCP-BDA at C-DAC Kharghar.
+- 💻 Interested in Data Engineering and Machine Learning.
+- 🚀 Exploring scalable data pipelines and real-time processing.
+- 🧠 Continuously improving problem-solving and technical skills.
 
 ---
 
-## 🌌 TECHNOLOGY INTERESTS
+## 🛠️ Technical Skills
 
-<div align="center">
+### Programming & Query Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 
-<table>
-<tr>
-<td align="center" width="33%">
+### Big Data & Data Engineering
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
+![Hive](https://img.shields.io/badge/Apache%20Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
 
-<img src="https://img.icons8.com/fluency/96/artificial-intelligence.png" width="55"/>
+### AI & Machine Learning
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-### Artificial Intelligence
-
-Exploring intelligent systems, AI applications and automation.
-
-</td>
-<td align="center" width="33%">
-
-<img src="https://img.icons8.com/fluency/96/brain.png" width="55"/>
-
-### Machine Learning
-
-Interested in predictive analytics, pattern recognition and model building.
-
-</td>
-<td align="center" width="33%">
-
-<img src="https://img.icons8.com/fluency/96/combo-chart.png" width="55"/>
-
-### Data Science
-
-Transforming datasets into insights and meaningful decisions.
-
-</td>
-</tr>
-<tr>
-<td align="center">
-
-<img src="https://img.icons8.com/fluency/96/database.png" width="55"/>
-
-### Big Data
-
-Distributed processing and large-scale data analytics.
-
-</td>
-<td align="center">
-
-<img src="https://img.icons8.com/fluency/96/cloud.png" width="55"/>
-
-### Cloud Computing
-
-Exploring cloud infrastructure and data platforms.
-
-</td>
-<td align="center">
-
-<img src="https://img.icons8.com/fluency/96/combo-chart.png" width="55"/>
-
-### Data Engineering
-
-Building data pipelines and processing workflows.
-
-</td>
-</tr>
-</table>
-
-</div>
+### Databases & Tools
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
-## 🛠️ TECHNICAL TOOLKIT
+## 🚀 Featured Projects
 
-### 01. Programming & Query Languages
+### 1. Smart Port Operations & Logistics Intelligence Platform
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white"/>
-</p>
+A data-driven platform designed to analyze port operations and logistics activities.
 
-### 02. Artificial Intelligence & Machine Learning
+- Analyzes vessel delays and container congestion.
+- Tracks operational activities across port logistics.
+- Identifies bottlenecks and resource utilization challenges.
+- Focuses on transforming operational data into actionable insights.
 
-<p>
-<img src="https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-</p>
+**Focus Areas:** Data Engineering | Big Data Analytics | Databricks | Python | SQL
 
-### 03. Big Data & Distributed Computing
+### 2. Real-Time Renewable Energy Intelligence & Predictive Maintenance Platform
 
-<p>
-<img src="https://img.shields.io/badge/Apache_Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black"/>
-<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Apache_Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black"/>
-<img src="https://img.shields.io/badge/Apache_Kafka-000000?style=for-the-badge&logo=apachekafka&logoColor=white"/>
-<img src="https://img.shields.io/badge/Delta_Lake-00ADD8?style=for-the-badge&logo=databricks&logoColor=white"/>
-<img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white"/>
-</p>
+A real-time data engineering solution focused on renewable energy monitoring and predictive maintenance.
 
-### 04. Cloud & Operating Systems
+- Processes streaming data using Apache Kafka.
+- Uses PySpark and Spark Structured Streaming for real-time processing.
+- Implements Delta Lake for reliable data storage.
+- Uses Apache Airflow for workflow orchestration.
+- Applies machine learning concepts to predictive maintenance.
 
-<p>
-<img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</p>
+**Focus Areas:** Kafka | PySpark | Spark Structured Streaming | Delta Lake | Airflow | Machine Learning
 
-### 05. Databases
+### 3. PostureIQ – Interactive Project Synopsis
 
-<p>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cassandra-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white"/>
-</p>
+An AI/ML-focused project exploring posture analysis and intelligent feedback.
+
+**Focus Areas:** Python | Computer Vision | AI/ML
 
 ---
 
-## 🚀 FEATURED C-DAC PROJECTS
+## 🎓 Education
 
-### ⚓ PROJECT 01 — SMART PORT OPERATIONS & LOGISTICS INTELLIGENCE PLATFORM
-
-<img width="100%" src="https://img.shields.io/badge/PROJECT_DOMAIN-PORT%20OPERATIONS%20%26%20LOGISTICS-075B70?style=for-the-badge"/>
-
-**Overview**
-
-A proposed Big Data intelligence platform designed to analyze port operations by processing vessel, container, truck and cargo information.
-
-The platform aims to identify operational inefficiencies, monitor congestion and provide insights for better resource utilization.
-
-**Key Objectives**
-
-- Analyze vessel arrival and departure patterns.
-- Identify container congestion and operational delays.
-- Process truck movement and cargo information.
-- Analyze port resource utilization.
-- Identify operational bottlenecks.
-- Support data-driven port management decisions.
-
-**Proposed Technology Stack**
-
-`Python` `PySpark` `Apache Kafka` `Apache Spark` `Delta Lake`
-
-**Expected Outcome**
-
-An integrated analytics platform that helps understand port operations and identify opportunities to improve logistics efficiency.
+| Qualification | Institution |
+|---|---|
+| PGCP – Big Data Analytics (Currently Pursuing) | C-DAC Kharghar |
+| BE – Computer Engineering (69%) | Pillai HOC College of Engineering and Technology |
+| HSC (65%) | CKT Junior College, New Panvel |
+| SSC (86.40%) | CKT School, New Panvel |
 
 ---
 
-### ⚡ PROJECT 02 — REAL-TIME RENEWABLE ENERGY INTELLIGENCE & PREDICTIVE MAINTENANCE PLATFORM
+## 🏆 Achievements
 
-<img width="100%" src="https://img.shields.io/badge/PROJECT_DOMAIN-RENEWABLE%20ENERGY%20%26%20AI-5146A8?style=for-the-badge"/>
-
-**Overview**
-
-A proposed intelligent data platform focused on monitoring renewable energy generation and identifying equipment anomalies using real-time data processing and predictive analytics.
-
-**Key Objectives**
-
-- Monitor solar and wind energy generation.
-- Process equipment sensor and weather information.
-- Identify abnormal equipment behavior.
-- Explore predictive maintenance approaches.
-- Generate alerts for potential equipment issues.
-- Automate data ingestion and processing workflows.
-
-**Proposed Technology Stack**
-
-`Python` `Apache Kafka` `PySpark` `Spark Structured Streaming` `Delta Lake` `Airflow`
-
-**Expected Outcome**
-
-A data-driven platform that supports energy monitoring, anomaly identification and maintenance planning.
+- Secured **4th position** in the combined October–November C-DAC leaderboard challenge.
+- Participated in Tech Expo 2025 and 2026.
+- Continuously developing practical skills through hands-on projects and technical challenges.
 
 ---
 
-## 🎓 EDUCATION
+## 📚 Currently Exploring
 
-### BACHELOR OF ENGINEERING — COMPUTER ENGINEERING
-
-**University of Mumbai**
-
-- Honours Specialization in Artificial Intelligence & Machine Learning
-
-### POST GRADUATE DIPLOMA — BIG DATA ANALYTICS
-
-**C-DAC Mumbai**
-
-Areas of study and practical learning:
-
-- Big Data Technologies
-- Python and R Programming
-- Database Management Systems
-- Advanced Analytics
-- Cloud Computing
-- Linux and Shell Scripting
-- Data Processing and Analytics
+- Advanced SQL and Python problem-solving.
+- Apache Kafka and real-time data streaming.
+- PySpark and distributed data processing.
+- Databricks and Delta Lake.
+- Machine Learning and AI applications.
+- Data pipeline design and orchestration.
 
 ---
 
-## 🏆 ACHIEVEMENTS & RECOGNITION
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/4TH%20POSITION-C--DAC%20MONTHLY%20LEADERBOARD-DAA520?style=for-the-badge&logo=medal&logoColor=white"/>
-
-### 🏅 Secured 4th Position in the C-DAC Monthly Leaderboard
-
-Recognized among the top performers during the monthly leaderboard period.
-
-</div>
-
----
-
-## 📚 CURRENTLY LEARNING
-
-| Domain | Focus Areas |
-|:---|:---|
-| Artificial Intelligence | AI concepts and applications |
-| Machine Learning | Predictive analytics and model development |
-| Data Science | Data exploration and statistical analysis |
-| Big Data | PySpark and distributed computing |
-| Data Engineering | Data pipelines and streaming |
-| Cloud Computing | AWS services and cloud infrastructure |
-| Databases | Advanced SQL and query optimization |
-
----
-
-## 🔄 MY DATA INTELLIGENCE WORKFLOW
-
-<div align="center">
+## 🔄 My Data Engineering Workflow
 
 ```mermaid
-flowchart TD
-    A["📥 Data Collection"] --> B["⚙️ Data Processing"]
-    B --> C["🗄️ Big Data Storage"]
-    C --> D["🧠 AI & ML"]
-    D --> E["📊 Data Analytics"]
-    E --> F["💡 Intelligent Insights"]
-
-    style A fill:#102A43,color:#fff,stroke:#00D9C5
-    style B fill:#123B55,color:#fff,stroke:#00D9C5
-    style C fill:#164E63,color:#fff,stroke:#00D9C5
-    style D fill:#3B2B70,color:#fff,stroke:#A78BFA
-    style E fill:#3B2B70,color:#fff,stroke:#A78BFA
-    style F fill:#075B70,color:#fff,stroke:#00D9C5
+flowchart LR
+    A[Data Sources] --> B[Data Ingestion]
+    B --> C[Apache Kafka]
+    C --> D[PySpark Processing]
+    D --> E[Delta Lake]
+    E --> F[Analytics & ML]
+    F --> G[Insights]
+    H[Apache Airflow] -. Orchestration .-> B
+    H -. Orchestration .-> D
 ```
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=PratikHadwale91&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PratikHadwale91&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+
+<img src="https://streak-stats.demolab.com?user=PratikHadwale91&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 🎯 CAREER VISION
+## 🤝 Let's Connect
 
-My goal is to explore the possibilities of Artificial Intelligence, Machine Learning and Big Data to build intelligent and scalable solutions.
-
-I aim to continuously improve my technical knowledge, work on practical projects and contribute to meaningful technology-driven innovations.
-
-**Areas I'm looking forward to growing in:**
-
-- AI & Machine Learning
-- Data Science & Predictive Analytics
-- Big Data Engineering
-- Cloud-Based Data Solutions
-
----
-
-## 🤝 LET'S CONNECT
+I'm always interested in connecting with people, learning new technologies, and exploring opportunities in Data Engineering, Big Data Analytics, and AI/ML.
 
 <div align="center">
 
-### Open to learning, collaboration and professional opportunities.
+📧 **Email:** pratikhadwale9791@gmail.com
 
-<a href="https://www.linkedin.com/in/pratik-hadwale-8ab870373/">
-<img src="https://img.shields.io/badge/LinkedIn-Pratik_Hadwale-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+🌐 **Portfolio:** https://pratik414.vercel.app/
 
-<a href="https://github.com/PratikHadwale91">
-<img src="https://img.shields.io/badge/GitHub-PratikHadwale91-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+💼 **LinkedIn:** https://www.linkedin.com/in/pratik-hadwale-8ab870373/
 
-<br/><br/>
+🐙 **GitHub:** https://github.com/PratikHadwale91
 
-<img src="https://komarev.com/ghpvc/?username=PratikHadwale91&label=PROFILE%20VIEWS&color=00D9C5&style=flat-square"/>
-
-<br/><br/>
-
-### ✨ THINK BIG. LEARN CONTINUOUSLY. BUILD INTELLIGENTLY.
-
-**AI • DATA • INNOVATION**
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9C5,50:123B62,100:080C24&height=120&section=footer"/>
+### "Learning Every Day. Building Every Day. Improving Every Day."
 
 </div>
